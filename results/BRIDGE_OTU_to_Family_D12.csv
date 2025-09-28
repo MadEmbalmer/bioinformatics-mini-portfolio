@@ -1,0 +1,4 @@
+family,n_otu_hits,fam_dAICc,fam_q,family_significant,example_otus
+Lachnospiraceae,2,-3.1571935898328576,0.9453076543305925,FALSE,"New.ReferenceOTU3, New.ReferenceOTU1"
+Ruminococcaceae,1,3.0777598702638755,0.3504465777953383,FALSE,221429
+S24-7,1,0.06791292144534111,0.10318893062704478,FALSE,348821
